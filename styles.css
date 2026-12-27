@@ -311,3 +311,82 @@ footer p {
     flex: 1;
   }
 }
+
+/* --- Task 4: Pre-Order Wishlist, Validation Messages & Status --- */
+.wishlist-panel {
+  background-color: var(--color-cream);
+  border: 2px solid var(--color-brown);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.wishlist-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
+
+.btn-secondary,
+.btn-link {
+  display: inline-block;
+  background-color: var(--color-brown);
+  color: var(--color-cream);
+  text-decoration: none;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 0.9rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.92rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-small {
+  padding: 0.25rem 0.6rem;
+  font-size: 0.82rem;
+  margin-left: 0.4rem;
+}
+
+.btn-secondary.is-saved {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+}
+
+.btn-secondary:hover,
+.btn-link:hover {
+  background-color: var(--color-peach);
+  color: var(--color-charcoal);
+}
+
+.field-error {
+  color: #9B1C1C;
+  font-size: 0.9rem;
+  font-weight: bold;
+  min-height: 1.1rem;
+}
+
+.input-error {
+  border-color: #9B1C1C;
+  background-color: #FFF5F5;
+}
+
+.form-status {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.form-status.is-error {
+  background-color: #FDE8E8;
+  color: #9B1C1C;
+  border: 1px solid #9B1C1C;
+}
+
+.form-status.is-success {
+  background-color: #DEF7EC;
+  color: #03543F;
+  border: 1px solid #03543F;
+}

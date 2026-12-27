@@ -31,12 +31,15 @@
 
           <label for="customer-name">Full Name (required):</label>
           <input type="text" id="customer-name" name="customer-name" required minlength="2" placeholder="Jane Doe">
+          <span id="customer-name-error" class="field-error" role="alert"></span>
 
           <label for="customer-email">Email Address (required):</label>
           <input type="email" id="customer-email" name="customer-email" required placeholder="jane@example.com">
+          <span id="customer-email-error" class="field-error" role="alert"></span>
 
           <label for="pickup-date">Preferred Pickup Date (required):</label>
           <input type="date" id="pickup-date" name="pickup-date" required>
+          <span id="pickup-date-error" class="field-error" role="alert"></span>
         </fieldset>
 
         <fieldset>
@@ -49,15 +52,18 @@
             <option value="event">Event / Catering Inquiry</option>
             <option value="question">General Question</option>
           </select>
+          <span id="request-type-error" class="field-error" role="alert"></span>
 
           <label for="item-details">Item Details or Message (required):</label>
           <textarea id="item-details" name="item-details" rows="4" required minlength="10" placeholder="List the loaves, pastries, cakes, quantities, or your question."></textarea>
+          <span id="item-details-error" class="field-error" role="alert"></span>
 
           <label for="allergy-notes">Allergy Notes (optional):</label>
           <textarea id="allergy-notes" name="allergy-notes" rows="3" placeholder="Share any nut, dairy, gluten, or other allergy notes if applicable."></textarea>
         </fieldset>
 
         <button type="submit">Submit Request</button>
+        <div id="form-status" class="form-status" aria-live="polite"></div>
       </form>
     </section>
 
@@ -86,5 +92,6 @@
   <footer>
     <p>&copy; 2026 North Star Bakery. Baked fresh with local grains in our neighborhood kitchen.</p>
   </footer>
+  <script src="app.js" defer></script>
 </body>
 </html>
