@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Contact &amp; Pre-Orders</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="bakery-logo.png" alt="North Star Bakery logo featuring a warm brown bread loaf with wheat stalks" width="180">
+    <h1>Contact &amp; Pre-Orders</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact &amp; Pre-Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Pre-Order Request &amp; Inquiry Form</h2>
+      <p>Use the form below to request a bakery pre-order or ask a general question. Please submit pre-orders at least 48 hours before your preferred pickup date. Required fields are marked.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Contact Information</legend>
+
+          <label for="customer-name">Full Name (required):</label>
+          <input type="text" id="customer-name" name="customer-name" required minlength="2" placeholder="Jane Doe">
+
+          <label for="customer-email">Email Address (required):</label>
+          <input type="email" id="customer-email" name="customer-email" required placeholder="jane@example.com">
+
+          <label for="pickup-date">Preferred Pickup Date (required):</label>
+          <input type="date" id="pickup-date" name="pickup-date" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Request Details</legend>
+
+          <label for="request-type">Request Type (required):</label>
+          <select id="request-type" name="request-type" required>
+            <option value="">-- Select a request type --</option>
+            <option value="pre-order">Pre-Order (Breads, Pastries, or Cakes)</option>
+            <option value="event">Event / Catering Inquiry</option>
+            <option value="question">General Question</option>
+          </select>
+
+          <label for="item-details">Item Details or Message (required):</label>
+          <textarea id="item-details" name="item-details" rows="4" required minlength="10" placeholder="List the loaves, pastries, cakes, quantities, or your question."></textarea>
+
+          <label for="allergy-notes">Allergy Notes (optional):</label>
+          <textarea id="allergy-notes" name="allergy-notes" rows="3" placeholder="Share any nut, dairy, gluten, or other allergy notes if applicable."></textarea>
+        </fieldset>
+
+        <button type="submit">Submit Request</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="visit-heading">
+      <h2 id="visit-heading">Visit Us</h2>
+      <address>
+        North Star Bakery<br>
+        412 Maple Avenue<br>
+        Downtown District<br>
+        Phone: (555) 234-5678<br>
+        Email: hello@northstarbakery.example
+      </address>
+    </section>
+
+    <section aria-labelledby="hours-heading">
+      <h2 id="hours-heading">Hours of Operation</h2>
+      <ul>
+        <li>Tuesday – Friday: 7:00 AM – 4:00 PM</li>
+        <li>Saturday: 7:00 AM – 4:00 PM</li>
+        <li>Sunday: 8:00 AM – 2:00 PM</li>
+        <li>Monday: Closed for starter feeding and prep</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 North Star Bakery. Baked fresh with local grains in our neighborhood kitchen.</p>
+  </footer>
+</body>
+</html>
